@@ -1,0 +1,10 @@
+version: 1
+frontend:
+  phases:
+    build:
+      commands:
+        - echo "Deploying static Andaaz Se app"
+  artifacts:
+    baseDirectory: /
+    files:
+      - '**/*'
